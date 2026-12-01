@@ -23,7 +23,7 @@ The userscript metadata now correctly identifies the project as version 1.0.0 ra
 ### Validation
 
 - Complete supplied source compared against the previously committed source.
-- Local JavaScript syntax check passed.
+- Local JavaScript syntax check not independently verified.
 - No live platform, browser integration, or authenticated submission testing performed.
 
 ### Limitations
