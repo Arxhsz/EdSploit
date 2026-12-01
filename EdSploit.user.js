@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         EdSploit
 // @namespace    edsploit
-// @version      2.0.0
+// @version      1.0.0
 // @description  EdPuzzle answer window: shows the answer key, auto-answers every multiple-choice question and skips the video. CSP-immune mirror fetch, no helper needed.
 // @author       Arxhsz
 // @match        https://edpuzzle.com/*
