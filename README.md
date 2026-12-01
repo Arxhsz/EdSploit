@@ -1,6 +1,9 @@
-# EdSploit
-
-**Version 1.0.0 · JavaScript userscript · Arxhsz**
+<div align="center">
+  <img src="assets/favicon.svg" alt="EdSploit logo" width="96" height="96">
+  <h1>EdSploit</h1>
+  <p><strong>Version 1.0.0 · JavaScript userscript · Arxhsz</strong></p>
+  <p><a href="EdSploit.user.js">Source code</a> · <a href="https://github.com/Arxhsz/EdSploit/releases">Releases</a> · <a href="CHANGELOG.md">Changelog</a></p>
+</div>
 
 EdSploit is an experimental browser userscript that demonstrates how a client-side overlay can interact with an educational video application. Its source combines a floating interface, assignment metadata processing, browser storage, network transport adapters, player controls and authenticated application requests in one JavaScript file.
 
@@ -27,6 +30,7 @@ EdSploit is an experimental browser userscript that demonstrates how a client-si
 | `EdSploit.user.js` | Complete 1,526-line userscript |
 | `README.md` | Project overview, architecture and limitations |
 | `CHANGELOG.md` | Version history and v1.0.0 release notes |
+| `assets/favicon.svg` | Original embedded EdSploit icon |
 
 The source is a self-contained immediately invoked function expression (IIFE) using strict mode. It does not import npm packages or require a compiled build. The userscript metadata declares its target origin, runtime grants, third-party connections and version. Those grants are significant: this is not a read-only extension.
 
@@ -115,7 +119,7 @@ These findings are based on static source review, not a live platform test.
 
 ## Development and validation
 
-The source can be reviewed as ordinary JavaScript. The supplied v1.0.0 source passed a local Node.js syntax check. This is a parse-only check; no live Edpuzzle requests, assignment modifications or end-to-end browser tests were performed.
+The source can be reviewed as ordinary JavaScript. The supplied v1.0.0 source was compared with the previous revision and reviewed statically. A local Node.js syntax check and live browser tests have not been independently verified. No live Edpuzzle requests or assignment modifications were performed as part of this review.
 
 Recommended future testing uses synthetic fixtures for text formatting, timestamp formatting, empty and malformed records, storage failures, overlapping navigation events and window lifecycle. Keep tests local and avoid real student accounts or production records.
 
