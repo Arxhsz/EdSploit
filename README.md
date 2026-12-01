@@ -1,9 +1,27 @@
-<div align="center">
-  <img src="assets/favicon.svg" alt="EdSploit logo" width="96" height="96">
-  <h1>EdSploit</h1>
-  <p><strong>Version 1.0.0 · JavaScript userscript · Arxhsz</strong></p>
-  <p><a href="EdSploit.user.js">Source code</a> · <a href="https://github.com/Arxhsz/EdSploit/releases">Releases</a> · <a href="CHANGELOG.md">Changelog</a></p>
-</div>
+<p align="center">
+  <img src="assets/favicon.svg" width="104" height="104" alt="EdSploit logo">
+</p>
+
+<h1 align="center">EDSPLOIT</h1>
+
+<p align="center"><strong>Experimental browser userscript for educational video application research.</strong></p>
+<p align="center">JavaScript · Browser Overlay · Video Controls · Arxhsz</p>
+
+<p align="center">
+  <a href="https://github.com/Arxhsz/EdSploit/blob/main/EdSploit.user.js"><img alt="Source code" src="https://img.shields.io/badge/SOURCE-CODE-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/Arxhsz/EdSploit/releases"><img alt="Releases" src="https://img.shields.io/badge/RELEASES-v1.0.0-222222?style=for-the-badge"></a>
+  <a href="https://github.com/Arxhsz/EdSploit/blob/main/CHANGELOG.md"><img alt="Changelog" src="https://img.shields.io/badge/CHANGELOG-HISTORY-333333?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Arxhsz/EdSploit/blob/main/EdSploit.user.js"><strong>SOURCE CODE</strong></a>
+  &nbsp; / &nbsp;
+  <a href="https://github.com/Arxhsz/EdSploit/releases"><strong>RELEASES</strong></a>
+  &nbsp; / &nbsp;
+  <a href="CHANGELOG.md"><strong>CHANGELOG</strong></a>
+</p>
+
+---
 
 EdSploit is an experimental browser userscript that demonstrates how a client-side overlay can interact with an educational video application. Its source combines a floating interface, assignment metadata processing, browser storage, network transport adapters, player controls and authenticated application requests in one JavaScript file.
 
